@@ -1,0 +1,17 @@
+[package]
+name = "ai_player_with_srt"
+version = "0.2.0"
+authors = ["Dr.Mard <sergej.khrumalo@gmail.com>"]
+description = "This app plays a video file while an AI agent (using the Whisper model) simultaneously displays the audio's text."
+license = "MIT"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+eframe = "0.29"
+ffmpeg-next = "7.1"
+rfd = "0.15"
+rodio = "0.19"
+whisper-rs = "0.12"
+ffmpeg-next = "7.1"
+symphonia = { version = "0.5", features = ["mp4", "aac", "pcm", "isomp4"] }
